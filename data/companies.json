@@ -1,0 +1,1753 @@
+{
+ "meta": {
+  "name": "N3mak Ransomware Leak-Site Exposure Index",
+  "generated_at": "2026-12-06T12:35:43Z",
+  "companies": 290,
+  "countries": 55,
+  "groups": 55,
+  "license": "CC BY 4.0 (attribution: N3mak Radar, https://namak7678.github.io/n3mak-radar/)",
+  "source": "Public ransomware leak-site listings aggregated by N3mak Radar"
+ },
+ "companies": [
+  {
+   "company": "vervaecke-nollet.be",
+   "group": "m3rx",
+   "country_code": "BE",
+   "country": "Belgium"
+  },
+  {
+   "company": "Gulf Agency Company",
+   "group": "Wallstreet",
+   "country_code": "AE",
+   "country": "United Arab Emirates"
+  },
+  {
+   "company": "Exceptional Healthcare Inc.",
+   "group": "metaencryptor",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Laempe Reich",
+   "group": "SoulGroup",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "www.leadersaluminium.ae",
+   "group": "krybit",
+   "country_code": "AE",
+   "country": "United Arab Emirates"
+  },
+  {
+   "company": "Airways Aviation",
+   "group": "qilin",
+   "country_code": "AE",
+   "country": "United Arab Emirates"
+  },
+  {
+   "company": "SEKISUI HOUSE, LTD",
+   "group": "metaencryptor",
+   "country_code": "JP",
+   "country": "Japan"
+  },
+  {
+   "company": "OmniPrint International",
+   "group": "metaencryptor",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Over Easy Office",
+   "group": "metaencryptor",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "SRM Technologies",
+   "group": "metaencryptor",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Negofin SAECA",
+   "group": "qilin",
+   "country_code": "AR",
+   "country": "Argentina"
+  },
+  {
+   "company": "chareiter.com",
+   "group": "m3rx",
+   "country_code": "DE",
+   "country": "Germany"
+  },
+  {
+   "company": "kureharita.com.tr",
+   "group": "m3rx",
+   "country_code": "TR",
+   "country": "Turkey"
+  },
+  {
+   "company": "barloso.com",
+   "group": "m3rx",
+   "country_code": "BR",
+   "country": "Brazil"
+  },
+  {
+   "company": "arshisoft.com",
+   "group": "m3rx",
+   "country_code": "IR",
+   "country": "Iran"
+  },
+  {
+   "company": "Tactive Software Systems",
+   "group": "Vexy Ransomware",
+   "country_code": "GB",
+   "country": "United Kingdom"
+  },
+  {
+   "company": "Di Gennaro",
+   "group": "qilin",
+   "country_code": "DE",
+   "country": "Germany"
+  },
+  {
+   "company": "CEPAM Lab",
+   "group": "Vexy Ransomware",
+   "country_code": "BR",
+   "country": "Brazil"
+  },
+  {
+   "company": "Cedar Graphics, Inc",
+   "group": "interlock",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Harney County",
+   "group": "Booba Project",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "McLane",
+   "group": "Whitearmor",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "pascongroup.com.au",
+   "group": "m3rx",
+   "country_code": "AU",
+   "country": "Australia"
+  },
+  {
+   "company": "progas.com.au",
+   "group": "m3rx",
+   "country_code": "AU",
+   "country": "Australia"
+  },
+  {
+   "company": "Kramer Ausenco",
+   "group": "qilin",
+   "country_code": "DE",
+   "country": "Germany"
+  },
+  {
+   "company": "joinautopilot.com",
+   "group": "Kotik",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Legacy Group Holdings",
+   "group": "qilin",
+   "country_code": "AU",
+   "country": "Australia"
+  },
+  {
+   "company": "Arlberger Bergbahnen AG",
+   "group": "aurora",
+   "country_code": "AT",
+   "country": "Austria"
+  },
+  {
+   "company": "Plumbs Limited",
+   "group": "aurora",
+   "country_code": "GB",
+   "country": "United Kingdom"
+  },
+  {
+   "company": "Elpro GmbH",
+   "group": "aurora",
+   "country_code": "DE",
+   "country": "Germany"
+  },
+  {
+   "company": "frigorificoforteboi.com.br",
+   "group": "m3rx",
+   "country_code": "BR",
+   "country": "Brazil"
+  },
+  {
+   "company": "wktecnologia.com.br",
+   "group": "m3rx",
+   "country_code": "BR",
+   "country": "Brazil"
+  },
+  {
+   "company": "bambacomputers.com",
+   "group": "m3rx",
+   "country_code": "BR",
+   "country": "Brazil"
+  },
+  {
+   "company": "sagresinformatica.com.br",
+   "group": "m3rx",
+   "country_code": "BR",
+   "country": "Brazil"
+  },
+  {
+   "company": "5stransportes.com.br",
+   "group": "m3rx",
+   "country_code": "BR",
+   "country": "Brazil"
+  },
+  {
+   "company": "Tebra",
+   "group": "qilin",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "CsBe – ICT Ausbildungszentrum Bern",
+   "group": "bravox",
+   "country_code": "CH",
+   "country": "Switzerland"
+  },
+  {
+   "company": "Hospital Albert Einstein",
+   "group": "Whitearmor",
+   "country_code": "BR",
+   "country": "Brazil"
+  },
+  {
+   "company": "Pan Brothers Associates Inc",
+   "group": "qilin",
+   "country_code": "PH",
+   "country": "Philippines"
+  },
+  {
+   "company": "Tarumã Distribuidora de Bebidas",
+   "group": "spacebears",
+   "country_code": "BR",
+   "country": "Brazil"
+  },
+  {
+   "company": "Company #216",
+   "group": "N0n",
+   "country_code": "BW",
+   "country": "Botswana"
+  },
+  {
+   "company": "cantorrandell.com",
+   "group": "m3rx",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "cavsolutions.co.uk",
+   "group": "m3rx",
+   "country_code": "GB",
+   "country": "United Kingdom"
+  },
+  {
+   "company": "socalpay.com",
+   "group": "m3rx",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "J-CAST Inc",
+   "group": "qilin",
+   "country_code": "JP",
+   "country": "Japan"
+  },
+  {
+   "company": "UChicago Medicine",
+   "group": "Redwire",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "prairielube.ca",
+   "group": "Aoqin",
+   "country_code": "CA",
+   "country": "Canada"
+  },
+  {
+   "company": "Toronto Metropolitan University",
+   "group": "Aoqin",
+   "country_code": "CA",
+   "country": "Canada"
+  },
+  {
+   "company": "PrintersPlus",
+   "group": "Aoqin",
+   "country_code": "CA",
+   "country": "Canada"
+  },
+  {
+   "company": "Affinity Heart Care",
+   "group": "N0n",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Company #291",
+   "group": "N0n",
+   "country_code": "CA",
+   "country": "Canada"
+  },
+  {
+   "company": "Company #293",
+   "group": "N0n",
+   "country_code": "CA",
+   "country": "Canada"
+  },
+  {
+   "company": "rbmelectricite.ch",
+   "group": "m3rx",
+   "country_code": "CH",
+   "country": "Switzerland"
+  },
+  {
+   "company": "zogg-ag.ch",
+   "group": "m3rx",
+   "country_code": "CH",
+   "country": "Switzerland"
+  },
+  {
+   "company": "University of Rochester Medical Center",
+   "group": "Redwire",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "F. Hoffmann-La Roche AG",
+   "group": "Inception",
+   "country_code": "CH",
+   "country": "Switzerland"
+  },
+  {
+   "company": "Tech+IP Advisory",
+   "group": "qilin",
+   "country_code": "AI",
+   "country": "Anguilla"
+  },
+  {
+   "company": "Laser Mechanisms",
+   "group": "qilin",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "The CCMC",
+   "group": "Dark Project",
+   "country_code": "CA",
+   "country": "Canada"
+  },
+  {
+   "company": "Cameroon government troops leaked",
+   "group": "HYFLOCK",
+   "country_code": "CM",
+   "country": "Cameroon"
+  },
+  {
+   "company": "Ningbo Gaofa",
+   "group": "Aoqin",
+   "country_code": "CN",
+   "country": "China"
+  },
+  {
+   "company": "Zhangjiagang Yangtze Spinning Co., Ltd.",
+   "group": "Eclipse",
+   "country_code": "CN",
+   "country": "China"
+  },
+  {
+   "company": "Saurer Intelligent Technology Co.",
+   "group": "aurora",
+   "country_code": "CN",
+   "country": "China"
+  },
+  {
+   "company": "Jiangsu Hengsheng Information Technology (江苏恒盛信息技术 / hensun.com)",
+   "group": "PixelLeaks",
+   "country_code": "CN",
+   "country": "China"
+  },
+  {
+   "company": "Huangshi Medical Laboratory (黄石医养医学检验) / Ezong Medical Group x Getein JV",
+   "group": "PixelLeaks",
+   "country_code": "CN",
+   "country": "China"
+  },
+  {
+   "company": "Daytonfreight",
+   "group": "emperador",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Central Transport",
+   "group": "emperador",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Arhaus",
+   "group": "emperador",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "KFC Corporation",
+   "group": "Inception",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Yum! Brands, Inc. / Taco Bell Corporation",
+   "group": "Inception",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "AbbVie Inc.",
+   "group": "Inception",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "AstraZeneca PLC",
+   "group": "Inception",
+   "country_code": "GB",
+   "country": "United Kingdom"
+  },
+  {
+   "company": "lax.it",
+   "group": "m3rx",
+   "country_code": "IT",
+   "country": "Italy"
+  },
+  {
+   "company": "thele.de",
+   "group": "m3rx",
+   "country_code": "DE",
+   "country": "Germany"
+  },
+  {
+   "company": "fitg.co.za",
+   "group": "m3rx",
+   "country_code": "ZA",
+   "country": "South Africa"
+  },
+  {
+   "company": "cey-tech.com",
+   "group": "krybit",
+   "country_code": "CY",
+   "country": "Cyprus"
+  },
+  {
+   "company": "United Pharmacy",
+   "group": "thegentlemen",
+   "country_code": "SA",
+   "country": "Saudi Arabia"
+  },
+  {
+   "company": "Clancy Systems International",
+   "group": "thegentlemen",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "sunways.com",
+   "group": "m3rx",
+   "country_code": "DE",
+   "country": "Germany"
+  },
+  {
+   "company": "levrum.com",
+   "group": "m3rx",
+   "country_code": "DE",
+   "country": "Germany"
+  },
+  {
+   "company": "All Kurier",
+   "group": "lamashtu",
+   "country_code": "DE",
+   "country": "Germany"
+  },
+  {
+   "company": "Newcon Builders",
+   "group": "qilin",
+   "country_code": "IN",
+   "country": "India"
+  },
+  {
+   "company": "Lincoln Pediatric Dentistry",
+   "group": "Booba Project",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Mandom (Malaysia) Sdn. Bhd",
+   "group": "Deadlock",
+   "country_code": "MY",
+   "country": "Malaysia"
+  },
+  {
+   "company": "Golden State Baptist College",
+   "group": "Dark Project",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "AMI Mechanical Corp",
+   "group": "Eclipse",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "traconelectric.com",
+   "group": "safepay",
+   "country_code": "RO",
+   "country": "Romania"
+  },
+  {
+   "company": "qrc-solutions.com",
+   "group": "safepay",
+   "country_code": "EC",
+   "country": "Ecuador"
+  },
+  {
+   "company": "Realta Technologies",
+   "group": "Eclipse",
+   "country_code": "IE",
+   "country": "Ireland"
+  },
+  {
+   "company": "VanMor",
+   "group": "Dark Project",
+   "country_code": "CA",
+   "country": "Canada"
+  },
+  {
+   "company": "Dong Engineering Consulting Company Data Breach",
+   "group": "HYFLOCK",
+   "country_code": "VN",
+   "country": "Vietnam"
+  },
+  {
+   "company": "Ginkgo Bioworks",
+   "group": "fulcrumsec",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Arab Software Computer / ASCON (Oracle ERP hosting, Alexandria)",
+   "group": "PixelLeaks",
+   "country_code": "EG",
+   "country": "Egypt"
+  },
+  {
+   "company": "Egyptian Steel Company",
+   "group": "SoulGroup",
+   "country_code": "EG",
+   "country": "Egypt"
+  },
+  {
+   "company": "AARP",
+   "group": "thegentlemen",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "NVIDIA",
+   "group": "thegentlemen",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Rosenberger Legal",
+   "group": "thegentlemen",
+   "country_code": "DE",
+   "country": "Germany"
+  },
+  {
+   "company": "Bio architecture Formosana",
+   "group": "thegentlemen",
+   "country_code": "TW",
+   "country": "Taiwan"
+  },
+  {
+   "company": "Ebema",
+   "group": "thegentlemen",
+   "country_code": "BE",
+   "country": "Belgium"
+  },
+  {
+   "company": "lafuente.es",
+   "group": "m3rx",
+   "country_code": "ES",
+   "country": "Spain"
+  },
+  {
+   "company": "Russell Bedford Colombia",
+   "group": "everest",
+   "country_code": "CO",
+   "country": "Colombia"
+  },
+  {
+   "company": "Cobo Group",
+   "group": "everest",
+   "country_code": "SG",
+   "country": "Singapore"
+  },
+  {
+   "company": "Quality Truck Bodies and Repair",
+   "group": "Eclipse",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Effico Servicios",
+   "group": "qilin",
+   "country_code": "ES",
+   "country": "Spain"
+  },
+  {
+   "company": "HESQUANDOR",
+   "group": "SoulGroup",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "LifeStance Health",
+   "group": "Redwire",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Greentech Renewables",
+   "group": "metaencryptor",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "JH Technology",
+   "group": "metaencryptor",
+   "country_code": "KR",
+   "country": "South Korea"
+  },
+  {
+   "company": "Heartland Honda",
+   "group": "Global Secret Group",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Ornico",
+   "group": "Global Secret Group",
+   "country_code": "ZA",
+   "country": "South Africa"
+  },
+  {
+   "company": "St Francis Borgia Catholic",
+   "group": "Booba Project",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Baya Data Breach",
+   "group": "HYFLOCK",
+   "country_code": "FR",
+   "country": "France"
+  },
+  {
+   "company": "Friedl Richardson",
+   "group": "thegentlemen",
+   "country_code": "AT",
+   "country": "Austria"
+  },
+  {
+   "company": "amerifreightsystems.com",
+   "group": "apt73",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Groupe Gagneraud",
+   "group": "thegentlemen",
+   "country_code": "FR",
+   "country": "France"
+  },
+  {
+   "company": "PIMENT INTERIM (GROUPE PIMENT)",
+   "group": "spacebears",
+   "country_code": "FR",
+   "country": "France"
+  },
+  {
+   "company": "Company #265",
+   "group": "N0n",
+   "country_code": "FR",
+   "country": "France"
+  },
+  {
+   "company": "chu-bordeaux.fr",
+   "group": "Scarlettgroup",
+   "country_code": "FR",
+   "country": "France"
+  },
+  {
+   "company": "Alla France",
+   "group": "everest",
+   "country_code": "FR",
+   "country": "France"
+  },
+  {
+   "company": "CHAMBOURCY",
+   "group": "incransom",
+   "country_code": "FR",
+   "country": "France"
+  },
+  {
+   "company": "Wilson J A Display",
+   "group": "qilin",
+   "country_code": "GB",
+   "country": "United Kingdom"
+  },
+  {
+   "company": "Company #295",
+   "group": "N0n",
+   "country_code": "GB",
+   "country": "United Kingdom"
+  },
+  {
+   "company": "Company #308",
+   "group": "N0n",
+   "country_code": "GB",
+   "country": "United Kingdom"
+  },
+  {
+   "company": "B... P...",
+   "group": "SilentRansomGroup",
+   "country_code": "GB",
+   "country": "United Kingdom"
+  },
+  {
+   "company": "GMG Group",
+   "group": "rhysida",
+   "country_code": "GB",
+   "country": "United Kingdom"
+  },
+  {
+   "company": "CD GROUP LTD",
+   "group": "qilin",
+   "country_code": "GB",
+   "country": "United Kingdom"
+  },
+  {
+   "company": "Stagg Group",
+   "group": "interlock",
+   "country_code": "GB",
+   "country": "United Kingdom"
+  },
+  {
+   "company": "Brit Ltd / Brit Insurance (britinsurance.com)",
+   "group": "incransom",
+   "country_code": "GB",
+   "country": "United Kingdom"
+  },
+  {
+   "company": "Osiiminppal",
+   "group": "Vexy Ransomware",
+   "country_code": "GL",
+   "country": "Greenland"
+  },
+  {
+   "company": "Nelson Jewellery Arts",
+   "group": "Orova",
+   "country_code": "HK",
+   "country": "Hong Kong"
+  },
+  {
+   "company": "King International Investment Ltd (HKEX: 00928, Lianhe Medical subsidiary)",
+   "group": "PixelLeaks",
+   "country_code": "HK",
+   "country": "Hong Kong"
+  },
+  {
+   "company": "BEAM Society (iBeam platform, www.ibeam.hk)",
+   "group": "PixelLeaks",
+   "country_code": "HK",
+   "country": "Hong Kong"
+  },
+  {
+   "company": "Alan Mok Engineering",
+   "group": "thegentlemen",
+   "country_code": "HK",
+   "country": "Hong Kong"
+  },
+  {
+   "company": "nvidia.com",
+   "group": "incransom",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Midtown Signs",
+   "group": "play",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Garcia Law, LLC",
+   "group": "rhysida",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "The Marcus Bryant Law Firm APLC",
+   "group": "rhysida",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Gibson Hill, P.C. law firm (Houston, Texas)",
+   "group": "rhysida",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Servicios Integrales de Salud SiSalud",
+   "group": "rhysida",
+   "country_code": "MX",
+   "country": "Mexico"
+  },
+  {
+   "company": "Dirjen Imigrasi Hendarsam Marantoko membantah",
+   "group": "HYFLOCK",
+   "country_code": "ID",
+   "country": "Indonesia"
+  },
+  {
+   "company": "Multotec",
+   "group": "rhysida",
+   "country_code": "ZA",
+   "country": "South Africa"
+  },
+  {
+   "company": "VC ERP Consulting Pvt. Ltd.",
+   "group": "rhysida",
+   "country_code": "IN",
+   "country": "India"
+  },
+  {
+   "company": "HealthMetrics Sdn Bhd",
+   "group": "Orova",
+   "country_code": "ID",
+   "country": "Indonesia"
+  },
+  {
+   "company": "CSI Engineering, Inc.",
+   "group": "Booba Project",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "DIECOM",
+   "group": "Booba Project",
+   "country_code": "DO",
+   "country": "Dominican Republic"
+  },
+  {
+   "company": "Marietta Dermatology Associates, PA",
+   "group": "pear",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "TC Industries",
+   "group": "thegentlemen",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Rolf Maier &amp; Co AG",
+   "group": "play",
+   "country_code": "CH",
+   "country": "Switzerland"
+  },
+  {
+   "company": "Rilievi Group",
+   "group": "Eclipse",
+   "country_code": "IT",
+   "country": "Italy"
+  },
+  {
+   "company": "obriengroupaustralia.com.au",
+   "group": "lockbit5",
+   "country_code": "AU",
+   "country": "Australia"
+  },
+  {
+   "company": "spiegelberg.com",
+   "group": "safepay",
+   "country_code": "DE",
+   "country": "Germany"
+  },
+  {
+   "company": "bienefeld-gmbh.de",
+   "group": "safepay",
+   "country_code": "DE",
+   "country": "Germany"
+  },
+  {
+   "company": "GRANZOTTO - Industrial Systemsfor Liquids, IGITECH SRL",
+   "group": "akira",
+   "country_code": "IT",
+   "country": "Italy"
+  },
+  {
+   "company": "Scott County Hospital &amp; Big South Fork Medical Center",
+   "group": "Dark Project",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Sicoma OMG",
+   "group": "akira",
+   "country_code": "IT",
+   "country": "Italy"
+  },
+  {
+   "company": "Arrows Corporation Co., Ltd.",
+   "group": "incransom",
+   "country_code": "JP",
+   "country": "Japan"
+  },
+  {
+   "company": "Sakurai Trading Co., Ltd.",
+   "group": "incransom",
+   "country_code": "JP",
+   "country": "Japan"
+  },
+  {
+   "company": "Koba Kensetsu Co., Ltd.",
+   "group": "incransom",
+   "country_code": "JP",
+   "country": "Japan"
+  },
+  {
+   "company": "Minichi Inc",
+   "group": "Dark Project",
+   "country_code": "JP",
+   "country": "Japan"
+  },
+  {
+   "company": "kinkisharyo.com",
+   "group": "everstake",
+   "country_code": "JP",
+   "country": "Japan"
+  },
+  {
+   "company": "KOWA",
+   "group": "everest",
+   "country_code": "JP",
+   "country": "Japan"
+  },
+  {
+   "company": "wakao.co.jp",
+   "group": "blackout",
+   "country_code": "JP",
+   "country": "Japan"
+  },
+  {
+   "company": "CENTERED CO., LTD.",
+   "group": "incransom",
+   "country_code": "JP",
+   "country": "Japan"
+  },
+  {
+   "company": "Osaki",
+   "group": "qilin",
+   "country_code": "JP",
+   "country": "Japan"
+  },
+  {
+   "company": "EiCOh",
+   "group": "thegentlemen",
+   "country_code": "JP",
+   "country": "Japan"
+  },
+  {
+   "company": "Lee Memorial Health System",
+   "group": "medusalocker",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Terminais",
+   "group": "medusalocker",
+   "country_code": "MZ",
+   "country": "Mozambique"
+  },
+  {
+   "company": "EKwiiK (EazyPay, ekwiik.com)",
+   "group": "PixelLeaks",
+   "country_code": "KE",
+   "country": "Kenya"
+  },
+  {
+   "company": "Johnson Bros. Bakery Supply, Inc.",
+   "group": "Global Secret Group",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Kessler Soils Engineering Products",
+   "group": "qilin",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Sielke",
+   "group": "thegentlemen",
+   "country_code": "DE",
+   "country": "Germany"
+  },
+  {
+   "company": "Triad Architects",
+   "group": "thegentlemen",
+   "country_code": "KE",
+   "country": "Kenya"
+  },
+  {
+   "company": "Tozin International Co., Ltd. Data Breach",
+   "group": "HYFLOCK",
+   "country_code": "KR",
+   "country": "South Korea"
+  },
+  {
+   "company": "Koh Young Technology",
+   "group": "everest",
+   "country_code": "KR",
+   "country": "South Korea"
+  },
+  {
+   "company": "Samsung Group: 1TB Data Breach from Ransomware Attack",
+   "group": "HYFLOCK",
+   "country_code": "KR",
+   "country": "South Korea"
+  },
+  {
+   "company": "Law Office of Ronald D. Weiss, P.C",
+   "group": "pear",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "www.sleepboxbymiracle.com",
+   "group": "krybit",
+   "country_code": "RU",
+   "country": "Russia"
+  },
+  {
+   "company": "alumil.com",
+   "group": "krybit",
+   "country_code": "GR",
+   "country": "Greece"
+  },
+  {
+   "company": "STL International Pte Ltd",
+   "group": "krybit",
+   "country_code": "SG",
+   "country": "Singapore"
+  },
+  {
+   "company": "Instant Access",
+   "group": "netrunner",
+   "country_code": "KW",
+   "country": "Kuwait"
+  },
+  {
+   "company": "I****** A*****",
+   "group": "netrunner",
+   "country_code": "KW",
+   "country": "Kuwait"
+  },
+  {
+   "company": "Alsanet",
+   "group": "spacebears",
+   "country_code": "MK",
+   "country": "North Macedonia"
+  },
+  {
+   "company": "University Goce Delcev At Stip",
+   "group": "thegentlemen",
+   "country_code": "MK",
+   "country": "North Macedonia"
+  },
+  {
+   "company": "National Agency Programmes and Mobility",
+   "group": "thegentlemen",
+   "country_code": "MK",
+   "country": "North Macedonia"
+  },
+  {
+   "company": "Grupo GIM",
+   "group": "qilin",
+   "country_code": "MX",
+   "country": "Mexico"
+  },
+  {
+   "company": "cfm.com.mx",
+   "group": "Eclipse",
+   "country_code": "MX",
+   "country": "Mexico"
+  },
+  {
+   "company": "ADN Energía S. de R.L. de C.V. (also referred to as ADN Energía or ADN Energia)",
+   "group": "spacebears",
+   "country_code": "MX",
+   "country": "Mexico"
+  },
+  {
+   "company": "Arendal",
+   "group": "thegentlemen",
+   "country_code": "MX",
+   "country": "Mexico"
+  },
+  {
+   "company": "Toyota Chihuahua",
+   "group": "qilin",
+   "country_code": "MX",
+   "country": "Mexico"
+  },
+  {
+   "company": "Company #233",
+   "group": "N0n",
+   "country_code": "MX",
+   "country": "Mexico"
+  },
+  {
+   "company": "Company #237",
+   "group": "N0n",
+   "country_code": "MX",
+   "country": "Mexico"
+  },
+  {
+   "company": "Seguridad Reyna (REYA)",
+   "group": "PixelLeaks",
+   "country_code": "MX",
+   "country": "Mexico"
+  },
+  {
+   "company": "Proymoda (proymoda.com.mx)",
+   "group": "PixelLeaks",
+   "country_code": "MX",
+   "country": "Mexico"
+  },
+  {
+   "company": "Name upcoming",
+   "group": "PixelLeaks",
+   "country_code": "MX",
+   "country": "Mexico"
+  },
+  {
+   "company": "Grupo San Cristobal",
+   "group": "thegentlemen",
+   "country_code": "MX",
+   "country": "Mexico"
+  },
+  {
+   "company": "BHIC Bofors Asia",
+   "group": "incransom",
+   "country_code": "MY",
+   "country": "Malaysia"
+  },
+  {
+   "company": "pah.com.my",
+   "group": "lockbit5",
+   "country_code": "MY",
+   "country": "Malaysia"
+  },
+  {
+   "company": "Kayaku Safety Systems Malaysia Sdn Bhd",
+   "group": "qilin",
+   "country_code": "MY",
+   "country": "Malaysia"
+  },
+  {
+   "company": "Carsem",
+   "group": "emperador",
+   "country_code": "MY",
+   "country": "Malaysia"
+  },
+  {
+   "company": "Ministry of Health Malaysia",
+   "group": "Panzer",
+   "country_code": "MY",
+   "country": "Malaysia"
+  },
+  {
+   "company": "Waterman Group",
+   "group": "rhysida",
+   "country_code": "GB",
+   "country": "United Kingdom"
+  },
+  {
+   "company": "radienzliving.com",
+   "group": "chaos",
+   "country_code": "DE",
+   "country": "Germany"
+  },
+  {
+   "company": "risingpharma.com",
+   "group": "Curious Worm",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "The Heartland Construction Group",
+   "group": "qilin",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Missouri Welding Institute (missouriweldinginstitute.com)",
+   "group": "PixelLeaks",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "World Wide Fittings",
+   "group": "bravox",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Franc-Oil",
+   "group": "Vexy Ransomware",
+   "country_code": "NG",
+   "country": "Nigeria"
+  },
+  {
+   "company": "benchmarkseniorliving.com",
+   "group": "Curious Worm",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "gamechangerwm.com",
+   "group": "incransom",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Oregon Linen",
+   "group": "qilin",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Company #207",
+   "group": "N0n",
+   "country_code": "NL",
+   "country": "Netherlands"
+  },
+  {
+   "company": "Metropolitan Community Health Services",
+   "group": "SoulGroup",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Scooter Autoservice gmbh",
+   "group": "emperador",
+   "country_code": "DE",
+   "country": "Germany"
+  },
+  {
+   "company": "Groupe SERL",
+   "group": "thegentlemen",
+   "country_code": "FR",
+   "country": "France"
+  },
+  {
+   "company": "PepsiCo",
+   "group": "Inception",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Fahrenheit DDB",
+   "group": "qilin",
+   "country_code": "PE",
+   "country": "Peru"
+  },
+  {
+   "company": "Ayala Property Management",
+   "group": "qilin",
+   "country_code": "PH",
+   "country": "Philippines"
+  },
+  {
+   "company": "Strategic Properties",
+   "group": "qilin",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "petstop",
+   "group": "ShadowByt3$",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Apex",
+   "group": "qilin",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Frey Properties of Highland LLC",
+   "group": "play",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Illinois Telephone",
+   "group": "qilin",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "sinagpawnshop.com",
+   "group": "safepay",
+   "country_code": "PH",
+   "country": "Philippines"
+  },
+  {
+   "company": "UCA General Insurance Services, Inc",
+   "group": "EndZone",
+   "country_code": "PH",
+   "country": "Philippines"
+  },
+  {
+   "company": "tiic.com.ph",
+   "group": "safepay",
+   "country_code": "PH",
+   "country": "Philippines"
+  },
+  {
+   "company": "Company #240",
+   "group": "N0n",
+   "country_code": "PH",
+   "country": "Philippines"
+  },
+  {
+   "company": "M.N. Textiles (Pvt) Ltd",
+   "group": "crypto24",
+   "country_code": "PK",
+   "country": "Pakistan"
+  },
+  {
+   "company": "Airblue",
+   "group": "Aoqin",
+   "country_code": "PK",
+   "country": "Pakistan"
+  },
+  {
+   "company": "Lucid Motors",
+   "group": "Inception",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "AutoZone, Inc.",
+   "group": "Inception",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Botelho &amp; Rodrigues",
+   "group": "Booba Project",
+   "country_code": "PT",
+   "country": "Portugal"
+  },
+  {
+   "company": "Advanced Micro Devices, Inc. (AMD)",
+   "group": "Inception",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Cigna Healthcare",
+   "group": "Inception",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Paychex, Inc.",
+   "group": "Inception",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Systems 4PT",
+   "group": "qilin",
+   "country_code": "PT",
+   "country": "Portugal"
+  },
+  {
+   "company": "santex.com.pk",
+   "group": "m3rx",
+   "country_code": "PK",
+   "country": "Pakistan"
+  },
+  {
+   "company": "R &amp; M Appraisal Reports slit",
+   "group": "qilin",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "dmf.med.sa",
+   "group": "Black-Eris",
+   "country_code": "SA",
+   "country": "Saudi Arabia"
+  },
+  {
+   "company": "grupodapsa.com",
+   "group": "lockbit5",
+   "country_code": "ES",
+   "country": "Spain"
+  },
+  {
+   "company": "Autorità di Sistema Portuale del Mar Tirreno Settentrionale It",
+   "group": "medusa",
+   "country_code": "IT",
+   "country": "Italy"
+  },
+  {
+   "company": "Tessilopera",
+   "group": "medusalocker",
+   "country_code": "IT",
+   "country": "Italy"
+  },
+  {
+   "company": "Quironsalud",
+   "group": "direwolf",
+   "country_code": "ES",
+   "country": "Spain"
+  },
+  {
+   "company": "Aixia Group AB (Nasdaq-listed AI/IT, Sweden)",
+   "group": "PixelLeaks",
+   "country_code": "SE",
+   "country": "Sweden"
+  },
+  {
+   "company": "Rise | A Community Service Partnership (also known as NJ Rise)",
+   "group": "spacebears",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Noble Inc.",
+   "group": "SoulGroup",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Behavior Intervention Services",
+   "group": "thegentlemen",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Indiabulls Housing Finance",
+   "group": "ransomhouse",
+   "country_code": "IN",
+   "country": "India"
+  },
+  {
+   "company": "RICK HINDERER KNOVES LLC",
+   "group": "Global Secret Group",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "ICO ASIAPCIFIC / ICO International Group",
+   "group": "Panzer",
+   "country_code": "SG",
+   "country": "Singapore"
+  },
+  {
+   "company": "E Xing Precision Design",
+   "group": "Orova",
+   "country_code": "SG",
+   "country": "Singapore"
+  },
+  {
+   "company": "santak.com.sg",
+   "group": "safepay",
+   "country_code": "SG",
+   "country": "Singapore"
+  },
+  {
+   "company": "offshore-ocs.com",
+   "group": "safepay",
+   "country_code": "SG",
+   "country": "Singapore"
+  },
+  {
+   "company": "sportsmansguide.com",
+   "group": "incransom",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "kwanpen.com",
+   "group": "m3rx",
+   "country_code": "TH",
+   "country": "Thailand"
+  },
+  {
+   "company": "northpoint-inc.com",
+   "group": "m3rx",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "KW Global Technology",
+   "group": "lamashtu",
+   "country_code": "TH",
+   "country": "Thailand"
+  },
+  {
+   "company": "Contrologic",
+   "group": "lamashtu",
+   "country_code": "TH",
+   "country": "Thailand"
+  },
+  {
+   "company": "thewoundpros.com",
+   "group": "Kotik",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "SynCardia Systems",
+   "group": "thegentlemen",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "NeedThese",
+   "group": "incransom",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Grundbaulabor Trier GmbH",
+   "group": "everest",
+   "country_code": "DE",
+   "country": "Germany"
+  },
+  {
+   "company": "RE/MAX Germany",
+   "group": "Panzer",
+   "country_code": "DE",
+   "country": "Germany"
+  },
+  {
+   "company": "Walgreen Co.",
+   "group": "Wallstreet",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Advantage Archives",
+   "group": "incransom",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "ARRB Group",
+   "group": "play",
+   "country_code": "AU",
+   "country": "Australia"
+  },
+  {
+   "company": "K&amp;A Industries",
+   "group": "interlock",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "The Tidewater Inn",
+   "group": "Aoqin",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Replogle Globes",
+   "group": "akira",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "HT Global Circuits",
+   "group": "thegentlemen",
+   "country_code": "TW",
+   "country": "Taiwan"
+  },
+  {
+   "company": "Kang Chiao International School (Linkou)",
+   "group": "osiris",
+   "country_code": "TW",
+   "country": "Taiwan"
+  },
+  {
+   "company": "threeroyal.com",
+   "group": "safepay",
+   "country_code": "TW",
+   "country": "Taiwan"
+  },
+  {
+   "company": "Merritt Woodwork",
+   "group": "SoulGroup",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "CobbleStone Software",
+   "group": "direwolf",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "ASIA FM Taiwan Inc",
+   "group": "HYFLOCK",
+   "country_code": "TW",
+   "country": "Taiwan"
+  },
+  {
+   "company": "Connectwell Industries Pvt Ltd (connectwell.com)",
+   "group": "PixelLeaks",
+   "country_code": "IN",
+   "country": "India"
+  },
+  {
+   "company": "sunvalleycyprus.com",
+   "group": "m3rx",
+   "country_code": "CY",
+   "country": "Cyprus"
+  },
+  {
+   "company": "noahsplay.com",
+   "group": "m3rx",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "semper solaris",
+   "group": "incransom",
+   "country_code": "US",
+   "country": "United States"
+  },
+  {
+   "company": "Technology Investment Joint Stock CompanyTACORP",
+   "group": "Orova",
+   "country_code": "VN",
+   "country": "Vietnam"
+  },
+  {
+   "company": "cih.com.vn",
+   "group": "lockbit5",
+   "country_code": "VN",
+   "country": "Vietnam"
+  },
+  {
+   "company": "Wei Tai Leather Viet Nam Co., Ltd (weitai-leather.com)",
+   "group": "PixelLeaks",
+   "country_code": "VN",
+   "country": "Vietnam"
+  },
+  {
+   "company": "TDS Tech (tdstech.com.vn)",
+   "group": "PixelLeaks",
+   "country_code": "VN",
+   "country": "Vietnam"
+  },
+  {
+   "company": "Esri South Africa",
+   "group": "thegentlemen",
+   "country_code": "ZA",
+   "country": "South Africa"
+  },
+  {
+   "company": "gmto.nl",
+   "group": "m3rx",
+   "country_code": "NL",
+   "country": "Netherlands"
+  },
+  {
+   "company": "bluelogic.ro",
+   "group": "m3rx",
+   "country_code": "RO",
+   "country": "Romania"
+  },
+  {
+   "company": "fluegel-klement.com",
+   "group": "m3rx",
+   "country_code": "AT",
+   "country": "Austria"
+  },
+  {
+   "company": "Btech C",
+   "group": "Aoqin",
+   "country_code": "ES",
+   "country": "Spain"
+  },
+  {
+   "company": "TESSIVAL S.R.L.",
+   "group": "qilin",
+   "country_code": "RO",
+   "country": "Romania"
+  },
+  {
+   "company": "HUTNÍ PROJEKT",
+   "group": "lamashtu",
+   "country_code": "CZ",
+   "country": "Czechia"
+  },
+  {
+   "company": "The Dureco AG",
+   "group": "Booba Project",
+   "country_code": "CH",
+   "country": "Switzerland"
+  },
+  {
+   "company": "https://knoch-raumausstattung.de",
+   "group": "incransom",
+   "country_code": "DE",
+   "country": "Germany"
+  }
+ ]
+}

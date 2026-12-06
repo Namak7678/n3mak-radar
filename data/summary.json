@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "name": "N3mak Ransomware Leak-Site Exposure Index",
+  "generated_at": "2026-12-06T12:35:43Z",
+  "companies": 290,
+  "countries": 55,
+  "groups": 55,
+  "license": "CC BY 4.0 (attribution: N3mak Radar, https://namak7678.github.io/n3mak-radar/)",
+  "source": "Public ransomware leak-site listings aggregated by N3mak Radar"
+ },
+ "by_country": [
+  {
+   "country_code": "US",
+   "country": "United States",
+   "companies": 87
+  },
+  {
+   "country_code": "DE",
+   "country": "Germany",
+   "companies": 17
+  },
+  {
+   "country_code": "GB",
+   "country": "United Kingdom",
+   "companies": 13
+  },
+  {
+   "country_code": "JP",
+   "country": "Japan",
+   "companies": 12
+  },
+  {
+   "country_code": "MX",
+   "country": "Mexico",
+   "companies": 12
+  },
+  {
+   "country_code": "BR",
+   "country": "Brazil",
+   "companies": 9
+  },
+  {
+   "country_code": "FR",
+   "country": "France",
+   "companies": 8
+  },
+  {
+   "country_code": "CA",
+   "country": "Canada",
+   "companies": 7
+  },
+  {
+   "country_code": "CH",
+   "country": "Switzerland",
+   "companies": 6
+  },
+  {
+   "country_code": "PH",
+   "country": "Philippines",
+   "companies": 6
+  },
+  {
+   "country_code": "IT",
+   "country": "Italy",
+   "companies": 6
+  },
+  {
+   "country_code": "MY",
+   "country": "Malaysia",
+   "companies": 6
+  },
+  {
+   "country_code": "SG",
+   "country": "Singapore",
+   "companies": 6
+  },
+  {
+   "country_code": "AU",
+   "country": "Australia",
+   "companies": 5
+  },
+  {
+   "country_code": "CN",
+   "country": "China",
+   "companies": 5
+  },
+  {
+   "country_code": "VN",
+   "country": "Vietnam",
+   "companies": 5
+  },
+  {
+   "country_code": "TW",
+   "country": "Taiwan",
+   "companies": 5
+  },
+  {
+   "country_code": "ES",
+   "country": "Spain",
+   "companies": 5
+  },
+  {
+   "country_code": "ZA",
+   "country": "South Africa",
+   "companies": 4
+  },
+  {
+   "country_code": "IN",
+   "country": "India",
+   "companies": 4
+  },
+  {
+   "country_code": "KR",
+   "country": "South Korea",
+   "companies": 4
+  },
+  {
+   "country_code": "HK",
+   "country": "Hong Kong",
+   "companies": 4
+  },
+  {
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "companies": 3
+  },
+  {
+   "country_code": "AT",
+   "country": "Austria",
+   "companies": 3
+  },
+  {
+   "country_code": "RO",
+   "country": "Romania",
+   "companies": 3
+  },
+  {
+   "country_code": "MK",
+   "country": "North Macedonia",
+   "companies": 3
+  },
+  {
+   "country_code": "PK",
+   "country": "Pakistan",
+   "companies": 3
+  },
+  {
+   "country_code": "TH",
+   "country": "Thailand",
+   "companies": 3
+  },
+  {
+   "country_code": "BE",
+   "country": "Belgium",
+   "companies": 2
+  },
+  {
+   "country_code": "CY",
+   "country": "Cyprus",
+   "companies": 2
+  },
+  {
+   "country_code": "SA",
+   "country": "Saudi Arabia",
+   "companies": 2
+  },
+  {
+   "country_code": "EG",
+   "country": "Egypt",
+   "companies": 2
+  },
+  {
+   "country_code": "ID",
+   "country": "Indonesia",
+   "companies": 2
+  },
+  {
+   "country_code": "KE",
+   "country": "Kenya",
+   "companies": 2
+  },
+  {
+   "country_code": "KW",
+   "country": "Kuwait",
+   "companies": 2
+  },
+  {
+   "country_code": "NL",
+   "country": "Netherlands",
+   "companies": 2
+  },
+  {
+   "country_code": "PT",
+   "country": "Portugal",
+   "companies": 2
+  },
+  {
+   "country_code": "AR",
+   "country": "Argentina",
+   "companies": 1
+  },
+  {
+   "country_code": "TR",
+   "country": "Turkey",
+   "companies": 1
+  },
+  {
+   "country_code": "IR",
+   "country": "Iran",
+   "companies": 1
+  },
+  {
+   "country_code": "BW",
+   "country": "Botswana",
+   "companies": 1
+  },
+  {
+   "country_code": "AI",
+   "country": "Anguilla",
+   "companies": 1
+  },
+  {
+   "country_code": "CM",
+   "country": "Cameroon",
+   "companies": 1
+  },
+  {
+   "country_code": "EC",
+   "country": "Ecuador",
+   "companies": 1
+  },
+  {
+   "country_code": "IE",
+   "country": "Ireland",
+   "companies": 1
+  },
+  {
+   "country_code": "CO",
+   "country": "Colombia",
+   "companies": 1
+  },
+  {
+   "country_code": "GL",
+   "country": "Greenland",
+   "companies": 1
+  },
+  {
+   "country_code": "DO",
+   "country": "Dominican Republic",
+   "companies": 1
+  },
+  {
+   "country_code": "MZ",
+   "country": "Mozambique",
+   "companies": 1
+  },
+  {
+   "country_code": "RU",
+   "country": "Russia",
+   "companies": 1
+  },
+  {
+   "country_code": "GR",
+   "country": "Greece",
+   "companies": 1
+  },
+  {
+   "country_code": "NG",
+   "country": "Nigeria",
+   "companies": 1
+  },
+  {
+   "country_code": "PE",
+   "country": "Peru",
+   "companies": 1
+  },
+  {
+   "country_code": "SE",
+   "country": "Sweden",
+   "companies": 1
+  },
+  {
+   "country_code": "CZ",
+   "country": "Czechia",
+   "companies": 1
+  }
+ ],
+ "by_group": [
+  {
+   "group": "m3rx",
+   "companies": 31
+  },
+  {
+   "group": "qilin",
+   "companies": 29
+  },
+  {
+   "group": "thegentlemen",
+   "companies": 23
+  },
+  {
+   "group": "PixelLeaks",
+   "companies": 14
+  },
+  {
+   "group": "incransom",
+   "companies": 14
+  },
+  {
+   "group": "N0n",
+   "companies": 11
+  },
+  {
+   "group": "Inception",
+   "companies": 11
+  },
+  {
+   "group": "safepay",
+   "companies": 9
+  },
+  {
+   "group": "rhysida",
+   "companies": 8
+  },
+  {
+   "group": "metaencryptor",
+   "companies": 7
+  },
+  {
+   "group": "Booba Project",
+   "companies": 7
+  },
+  {
+   "group": "Aoqin",
+   "companies": 7
+  },
+  {
+   "group": "HYFLOCK",
+   "companies": 7
+  },
+  {
+   "group": "SoulGroup",
+   "companies": 6
+  },
+  {
+   "group": "Eclipse",
+   "companies": 6
+  },
+  {
+   "group": "everest",
+   "companies": 6
+  },
+  {
+   "group": "krybit",
+   "companies": 5
+  },
+  {
+   "group": "spacebears",
+   "companies": 5
+  },
+  {
+   "group": "Dark Project",
+   "companies": 5
+  },
+  {
+   "group": "emperador",
+   "companies": 5
+  },
+  {
+   "group": "Vexy Ransomware",
+   "companies": 4
+  },
+  {
+   "group": "aurora",
+   "companies": 4
+  },
+  {
+   "group": "lamashtu",
+   "companies": 4
+  },
+  {
+   "group": "Global Secret Group",
+   "companies": 4
+  },
+  {
+   "group": "Orova",
+   "companies": 4
+  },
+  {
+   "group": "play",
+   "companies": 4
+  },
+  {
+   "group": "lockbit5",
+   "companies": 4
+  },
+  {
+   "group": "interlock",
+   "companies": 3
+  },
+  {
+   "group": "Redwire",
+   "companies": 3
+  },
+  {
+   "group": "akira",
+   "companies": 3
+  },
+  {
+   "group": "medusalocker",
+   "companies": 3
+  },
+  {
+   "group": "Panzer",
+   "companies": 3
+  },
+  {
+   "group": "Wallstreet",
+   "companies": 2
+  },
+  {
+   "group": "Whitearmor",
+   "companies": 2
+  },
+  {
+   "group": "Kotik",
+   "companies": 2
+  },
+  {
+   "group": "bravox",
+   "companies": 2
+  },
+  {
+   "group": "pear",
+   "companies": 2
+  },
+  {
+   "group": "netrunner",
+   "companies": 2
+  },
+  {
+   "group": "Curious Worm",
+   "companies": 2
+  },
+  {
+   "group": "direwolf",
+   "companies": 2
+  },
+  {
+   "group": "Deadlock",
+   "companies": 1
+  },
+  {
+   "group": "fulcrumsec",
+   "companies": 1
+  },
+  {
+   "group": "apt73",
+   "companies": 1
+  },
+  {
+   "group": "Scarlettgroup",
+   "companies": 1
+  },
+  {
+   "group": "SilentRansomGroup",
+   "companies": 1
+  },
+  {
+   "group": "everstake",
+   "companies": 1
+  },
+  {
+   "group": "blackout",
+   "companies": 1
+  },
+  {
+   "group": "chaos",
+   "companies": 1
+  },
+  {
+   "group": "ShadowByt3$",
+   "companies": 1
+  },
+  {
+   "group": "EndZone",
+   "companies": 1
+  },
+  {
+   "group": "crypto24",
+   "companies": 1
+  },
+  {
+   "group": "Black-Eris",
+   "companies": 1
+  },
+  {
+   "group": "medusa",
+   "companies": 1
+  },
+  {
+   "group": "ransomhouse",
+   "companies": 1
+  },
+  {
+   "group": "osiris",
+   "companies": 1
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ransomware leak-site dataset — free open data (CC BY 4.0) | N3mak Radar</title>
+<meta name="description" content="Free JSON dataset of companies published on ransomware leak sites: 290 named victims, 55 countries, 55 groups. Open data under CC BY 4.0, updated automatically.">
+<style>
+:root{--bg:#07080b;--card:#0e1116;--line:#1e2430;--ink:#eef1f8;--mut:#94a0b4;--acc:#22d3ee}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.65}
+.wrap{max-width:840px;margin:0 auto;padding:34px 18px 60px}
+h1{font-size:27px;line-height:1.3;margin:0 0 8px}h2{font-size:18px;color:var(--acc);margin:30px 0 8px}
+p,li{color:#c9d3e2}.mut{color:var(--mut);font-size:14px}
+a{color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+pre{background:#0a0d12;border:1px solid var(--line);border-radius:10px;padding:12px;overflow:auto;font-size:13px;color:#d7e3f4}
+.btn{display:inline-block;background:var(--acc);color:#04121a;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;margin:10px 10px 10px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid var(--line);padding:8px;text-align:left}th{color:var(--acc)}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Dataset",
+  "name": "N3mak Ransomware Leak-Site Exposure Index",
+  "description": "Companies published on ransomware leak sites, aggregated from public group listings. Includes company name, extortion group, ISO country code and country name. 290 named companies across 55 countries and 55 groups, refreshed automatically.",
+  "url": "https://namak7678.github.io/n3mak-radar/dataset.html",
+  "keywords": ["ransomware","leak site","data breach","cybersecurity","threat intelligence","exposure index"],
+  "creator": {"@type": "Organization", "name": "N3mak Radar", "url": "https://namak7678.github.io/n3mak-radar/"},
+  "publisher": {"@type": "Organization", "name": "N3mak Radar", "url": "https://namak7678.github.io/n3mak-radar/"},
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "temporalCoverage": "2026/..",
+  "distribution": [
+    {"@type":"DataDownload","name":"companies.json","encodingFormat":"application/json","contentUrl":"https://namak7678.github.io/n3mak-radar/data/companies.json"},
+    {"@type":"DataDownload","name":"summary.json","encodingFormat":"application/json","contentUrl":"https://namak7678.github.io/n3mak-radar/data/summary.json"}
+  ]
+}
+</script></head><body><div class="wrap">
+<p class="mut"><a href="index.html">N3mak Radar</a> / open dataset</p>
+<h1>Ransomware leak-site dataset — free, open, machine-readable</h1>
+<p>Every company we track that has been named by a ransomware group, as JSON. No key, no signup, no rate limit. Built for researchers, journalists and security teams who need the raw list instead of a screenshot.</p>
+
+<div class="card">
+<table>
+<tr><th>Companies</th><th>Countries</th><th>Groups</th><th>License</th></tr>
+<tr><td>290</td><td>55</td><td>55</td><td>CC BY 4.0</td></tr>
+</table>
+<p class="mut" style="margin-bottom:0">Regenerated automatically. Counts reflect the last build.</p>
+</div>
+
+<h2>Endpoints</h2>
+<pre>https://namak7678.github.io/n3mak-radar/data/companies.json
+https://namak7678.github.io/n3mak-radar/data/summary.json</pre>
+<p>companies.json shape:</p>
+<pre>{
+  "meta": {"name": "...", "generated_at": "2026-12-06T12:35:43Z",
+           "companies": 290, "countries": 55, "groups": 55,
+           "license": "CC BY 4.0 (attribution: N3mak Radar, ...)"},
+  "companies": [
+    {"company": "Gulf Agency Company", "group": "Wallstreet",
+     "country_code": "AE", "country": "United Arab Emirates"}
+  ]
+}</pre>
+<p>summary.json adds <code>by_country</code> and <code>by_group</code> ranked lists.</p>
+
+<h2>Quick use</h2>
+<pre>curl -s https://namak7678.github.io/n3mak-radar/data/companies.json \
+  | jq -r '.companies[] | select(.country_code=="NL") | .company'</pre>
+<p class="mut">CORS is open (GitHub Pages), so browser fetch works directly.</p>
+
+<h2>Attribution</h2>
+<p>Free for commercial and editorial use under CC BY 4.0. Please credit and link: <em>Source: N3mak Radar, https://namak7678.github.io/n3mak-radar/</em></p>
+
+<h2>Method and limits</h2>
+<p>Aggregated from publicly published leak-site listings. A listing is a claim by the group, not proof of a breach; some entries are disputed, recycled or fake. We publish names and countries, never victim contact data or stolen content. If your company is listed and you believe it is wrong, use the checker page contact.</p>
+
+<h2>Need it per country or per sector?</h2>
+<p>The paid brief adds per-company context, group behaviour, sector patterns and a weekly diff of new names.</p>
+<a class="btn" href="check.html">Check a company free</a>
+<a class="btn" href="services.html" style="background:#0e1116;color:#22d3ee;border:1px solid #22d3ee">See the paid brief</a>
+<p class="mut">N3mak Radar · Netherlands · issafam777@gmail.com</p>
+</div></body></html>
