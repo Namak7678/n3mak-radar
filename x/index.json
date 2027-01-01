@@ -1,8 +1,8 @@
 {
  "meta": {
   "name": "N3mak named exposure records",
-  "count": 290,
-  "snapshot": "2026-12-06",
+  "count": 329,
+  "snapshot": "2027-01-01",
   "license": "CC BY 4.0 — attribution N3mak Radar",
   "caveat": "A leak-site listing is an unverified claim, not proof of a breach.",
   "hub": "https://namak7678.github.io/n3mak-radar/x/"
@@ -21,6 +21,13 @@
    "country": "United States",
    "cc": "US",
    "page": "https://namak7678.github.io/n3mak-radar/x/aarp.html"
+  },
+  {
+   "domain": "abaco.com",
+   "group": "thegentlemen",
+   "country": "United States",
+   "cc": "US",
+   "page": "https://namak7678.github.io/n3mak-radar/x/abaco-com.html"
   },
   {
    "domain": "AbbVie Inc.",
@@ -56,6 +63,13 @@
    "country": "United States",
    "cc": "US",
    "page": "https://namak7678.github.io/n3mak-radar/x/affinity-heart-care.html"
+  },
+  {
+   "domain": "agbingenieria.com",
+   "group": "thegentlemen",
+   "country": "Spain",
+   "cc": "ES",
+   "page": "https://namak7678.github.io/n3mak-radar/x/agbingenieria-com.html"
   },
   {
    "domain": "Airblue",
@@ -135,6 +149,13 @@
    "page": "https://namak7678.github.io/n3mak-radar/x/apex.html"
   },
   {
+   "domain": "apuntoreformas.com",
+   "group": "thegentlemen",
+   "country": "Spain",
+   "cc": "ES",
+   "page": "https://namak7678.github.io/n3mak-radar/x/apuntoreformas-com.html"
+  },
+  {
    "domain": "Arab Software Computer / ASCON (Oracle ERP hosting, Alexandria)",
    "group": "PixelLeaks",
    "country": "Egypt",
@@ -161,6 +182,13 @@
    "country": "Austria",
    "cc": "AT",
    "page": "https://namak7678.github.io/n3mak-radar/x/arlberger-bergbahnen-ag.html"
+  },
+  {
+   "domain": "arnamarketing.com",
+   "group": "BrainCipher",
+   "country": "Brazil",
+   "cc": "BR",
+   "page": "https://namak7678.github.io/n3mak-radar/x/arnamarketing-com.html"
   },
   {
    "domain": "ARRB Group",
@@ -254,6 +282,13 @@
    "page": "https://namak7678.github.io/n3mak-radar/x/beam-society-ibeam-platform-www-ibeam-hk.html"
   },
   {
+   "domain": "bedfordswanhotel.co.uk",
+   "group": "rhysida",
+   "country": "United Kingdom",
+   "cc": "GB",
+   "page": "https://namak7678.github.io/n3mak-radar/x/bedfordswanhotel-co-uk.html"
+  },
+  {
    "domain": "Behavior Intervention Services",
    "group": "thegentlemen",
    "country": "United States",
@@ -317,6 +352,13 @@
    "page": "https://namak7678.github.io/n3mak-radar/x/btech-c.html"
   },
   {
+   "domain": "burnsbynum.com",
+   "group": "osiris",
+   "country": "United States",
+   "cc": "US",
+   "page": "https://namak7678.github.io/n3mak-radar/x/burnsbynum-com.html"
+  },
+  {
    "domain": "Cameroon government troops leaked",
    "group": "HYFLOCK",
    "country": "Cameroon",
@@ -331,11 +373,25 @@
    "page": "https://namak7678.github.io/n3mak-radar/x/cantorrandell-com.html"
   },
   {
+   "domain": "Carrington Colleges Group",
+   "group": "osiris",
+   "country": "United States",
+   "cc": "US",
+   "page": "https://namak7678.github.io/n3mak-radar/x/carrington-colleges-group.html"
+  },
+  {
    "domain": "Carsem",
    "group": "emperador",
    "country": "Malaysia",
    "cc": "MY",
    "page": "https://namak7678.github.io/n3mak-radar/x/carsem.html"
+  },
+  {
+   "domain": "Carter Ledyard & Milburn",
+   "group": "Paradox",
+   "country": "United States",
+   "cc": "US",
+   "page": "https://namak7678.github.io/n3mak-radar/x/carter-ledyard-milburn.html"
   },
   {
    "domain": "cavsolutions.co.uk",
@@ -555,11 +611,32 @@
    "page": "https://namak7678.github.io/n3mak-radar/x/daytonfreight.html"
   },
   {
+   "domain": "DBESL",
+   "group": "emperador",
+   "country": "Nigeria",
+   "cc": "NG",
+   "page": "https://namak7678.github.io/n3mak-radar/x/dbesl.html"
+  },
+  {
+   "domain": "dfdrussell.org",
+   "group": "incransom",
+   "country": "United States",
+   "cc": "US",
+   "page": "https://namak7678.github.io/n3mak-radar/x/dfdrussell-org.html"
+  },
+  {
    "domain": "Di Gennaro",
    "group": "qilin",
    "country": "Germany",
    "cc": "DE",
    "page": "https://namak7678.github.io/n3mak-radar/x/di-gennaro.html"
+  },
+  {
+   "domain": "Dieckhoff Textilsysteme",
+   "group": "payload",
+   "country": "Germany",
+   "cc": "DE",
+   "page": "https://namak7678.github.io/n3mak-radar/x/dieckhoff-textilsysteme.html"
   },
   {
    "domain": "DIECOM",
@@ -653,6 +730,13 @@
    "page": "https://namak7678.github.io/n3mak-radar/x/exceptional-healthcare-inc.html"
   },
   {
+   "domain": "exodus.com",
+   "group": "Red John",
+   "country": "Unknown",
+   "cc": "",
+   "page": "https://namak7678.github.io/n3mak-radar/x/exodus-com.html"
+  },
+  {
    "domain": "F. Hoffmann-La Roche AG",
    "group": "Inception",
    "country": "Switzerland",
@@ -686,6 +770,13 @@
    "country": "Nigeria",
    "cc": "NG",
    "page": "https://namak7678.github.io/n3mak-radar/x/franc-oil.html"
+  },
+  {
+   "domain": "freshedgefood",
+   "group": "iah6477",
+   "country": "United States",
+   "cc": "US",
+   "page": "https://namak7678.github.io/n3mak-radar/x/freshedgefood.html"
   },
   {
    "domain": "Frey Properties of Highland LLC",
@@ -826,6 +917,13 @@
    "country": "United States",
    "cc": "US",
    "page": "https://namak7678.github.io/n3mak-radar/x/harney-county.html"
+  },
+  {
+   "domain": "health and life AG",
+   "group": "everest",
+   "country": "Switzerland",
+   "cc": "CH",
+   "page": "https://namak7678.github.io/n3mak-radar/x/health-and-life-ag.html"
   },
   {
    "domain": "HealthMetrics Sdn Bhd",
@@ -1031,6 +1129,13 @@
    "page": "https://namak7678.github.io/n3mak-radar/x/kramer-ausenco.html"
   },
   {
+   "domain": "krkapharmaindia.com",
+   "group": "Wasp",
+   "country": "India",
+   "cc": "IN",
+   "page": "https://namak7678.github.io/n3mak-radar/x/krkapharmaindia-com.html"
+  },
+  {
    "domain": "kureharita.com.tr",
    "group": "m3rx",
    "country": "Turkey",
@@ -1157,6 +1262,13 @@
    "page": "https://namak7678.github.io/n3mak-radar/x/mclane.html"
   },
   {
+   "domain": "medsimple.com",
+   "group": "Kodot",
+   "country": "Brazil",
+   "cc": "BR",
+   "page": "https://namak7678.github.io/n3mak-radar/x/medsimple-com.html"
+  },
+  {
    "domain": "Merritt Woodwork",
    "group": "SoulGroup",
    "country": "United States",
@@ -1197,6 +1309,13 @@
    "country": "United States",
    "cc": "US",
    "page": "https://namak7678.github.io/n3mak-radar/x/missouri-welding-institute-missouriweldinginstitute-com.html"
+  },
+  {
+   "domain": "Mr.Hi Smart+",
+   "group": "everest",
+   "country": "Unknown",
+   "cc": "",
+   "page": "https://namak7678.github.io/n3mak-radar/x/mr-hi-smart.html"
   },
   {
    "domain": "Multotec",
@@ -1311,6 +1430,13 @@
    "page": "https://namak7678.github.io/n3mak-radar/x/omniprint-international.html"
   },
   {
+   "domain": "openly.com",
+   "group": "CuckLeaks",
+   "country": "United States",
+   "cc": "US",
+   "page": "https://namak7678.github.io/n3mak-radar/x/openly-com.html"
+  },
+  {
    "domain": "Oregon Linen",
    "group": "qilin",
    "country": "United States",
@@ -1414,6 +1540,13 @@
    "country": "Canada",
    "cc": "CA",
    "page": "https://namak7678.github.io/n3mak-radar/x/printersplus.html"
+  },
+  {
+   "domain": "profileproducts.com.au",
+   "group": "m3rx",
+   "country": "Australia",
+   "cc": "AU",
+   "page": "https://namak7678.github.io/n3mak-radar/x/profileproducts-com-au.html"
   },
   {
    "domain": "progas.com.au",
@@ -1731,6 +1864,20 @@
    "page": "https://namak7678.github.io/n3mak-radar/x/systems-4pt.html"
   },
   {
+   "domain": "Süße Schachtel Manufaktur",
+   "group": "payload",
+   "country": "Germany",
+   "cc": "DE",
+   "page": "https://namak7678.github.io/n3mak-radar/x/sue-schachtel-manufaktur.html"
+  },
+  {
+   "domain": "T***",
+   "group": "Paradox",
+   "country": "Unknown",
+   "cc": "",
+   "page": "https://namak7678.github.io/n3mak-radar/x/t.html"
+  },
+  {
    "domain": "Tactive Software Systems",
    "group": "Vexy Ransomware",
    "country": "United Kingdom",
@@ -1752,11 +1899,25 @@
    "page": "https://namak7678.github.io/n3mak-radar/x/tc-industries.html"
   },
   {
+   "domain": "tdk.com",
+   "group": "BrainCipher",
+   "country": "Japan",
+   "cc": "JP",
+   "page": "https://namak7678.github.io/n3mak-radar/x/tdk-com.html"
+  },
+  {
    "domain": "TDS Tech (tdstech.com.vn)",
    "group": "PixelLeaks",
    "country": "Vietnam",
    "cc": "VN",
    "page": "https://namak7678.github.io/n3mak-radar/x/tds-tech-tdstech-com-vn.html"
+  },
+  {
+   "domain": "teadit.com",
+   "group": "thegentlemen",
+   "country": "United States",
+   "cc": "US",
+   "page": "https://namak7678.github.io/n3mak-radar/x/teadit-com.html"
   },
   {
    "domain": "Tebra",
@@ -1857,6 +2018,13 @@
    "page": "https://namak7678.github.io/n3mak-radar/x/threeroyal-com.html"
   },
   {
+   "domain": "thrustmaster.com",
+   "group": "Whitearmor",
+   "country": "United States",
+   "cc": "US",
+   "page": "https://namak7678.github.io/n3mak-radar/x/thrustmaster-com.html"
+  },
+  {
    "domain": "tiic.com.ph",
    "group": "safepay",
    "country": "Philippines",
@@ -1934,6 +2102,13 @@
    "page": "https://namak7678.github.io/n3mak-radar/x/university-of-rochester-medical-center.html"
   },
   {
+   "domain": "usconec.com",
+   "group": "rhysida",
+   "country": "United States",
+   "cc": "US",
+   "page": "https://namak7678.github.io/n3mak-radar/x/usconec-com.html"
+  },
+  {
    "domain": "VanMor",
    "group": "Dark Project",
    "country": "Canada",
@@ -1997,11 +2172,60 @@
    "page": "https://namak7678.github.io/n3mak-radar/x/wktecnologia-com-br.html"
   },
   {
+   "domain": "WorkWell",
+   "group": "Spirals",
+   "country": "Unknown",
+   "cc": "",
+   "page": "https://namak7678.github.io/n3mak-radar/x/workwell.html"
+  },
+  {
    "domain": "World Wide Fittings",
    "group": "bravox",
    "country": "United States",
    "cc": "US",
    "page": "https://namak7678.github.io/n3mak-radar/x/world-wide-fittings.html"
+  },
+  {
+   "domain": "www.allkidsdentalgroup.com",
+   "group": "bravox",
+   "country": "United States",
+   "cc": "US",
+   "page": "https://namak7678.github.io/n3mak-radar/x/www-allkidsdentalgroup-com.html"
+  },
+  {
+   "domain": "www.amerilodgegroup.com",
+   "group": "qilin",
+   "country": "United States",
+   "cc": "US",
+   "page": "https://namak7678.github.io/n3mak-radar/x/www-amerilodgegroup-com.html"
+  },
+  {
+   "domain": "www.apihealthcare.com",
+   "group": "Wasp",
+   "country": "United States",
+   "cc": "US",
+   "page": "https://namak7678.github.io/n3mak-radar/x/www-apihealthcare-com.html"
+  },
+  {
+   "domain": "www.berger-logistik.com",
+   "group": "qilin",
+   "country": "Germany",
+   "cc": "DE",
+   "page": "https://namak7678.github.io/n3mak-radar/x/www-berger-logistik-com.html"
+  },
+  {
+   "domain": "www.cabrini.com.au",
+   "group": "Wasp",
+   "country": "Australia",
+   "cc": "AU",
+   "page": "https://namak7678.github.io/n3mak-radar/x/www-cabrini-com-au.html"
+  },
+  {
+   "domain": "www.fronius.com",
+   "group": "Wasp",
+   "country": "Austria",
+   "cc": "AT",
+   "page": "https://namak7678.github.io/n3mak-radar/x/www-fronius-com.html"
   },
   {
    "domain": "www.leadersaluminium.ae",
@@ -2011,11 +2235,60 @@
    "page": "https://namak7678.github.io/n3mak-radar/x/www-leadersaluminium-ae.html"
   },
   {
+   "domain": "www.nationalbeverage.com",
+   "group": "qilin",
+   "country": "United States",
+   "cc": "US",
+   "page": "https://namak7678.github.io/n3mak-radar/x/www-nationalbeverage-com.html"
+  },
+  {
+   "domain": "www.pbcgov.org",
+   "group": "Wasp",
+   "country": "United States",
+   "cc": "US",
+   "page": "https://namak7678.github.io/n3mak-radar/x/www-pbcgov-org.html"
+  },
+  {
+   "domain": "www.rishabh.co.in",
+   "group": "Eclipse",
+   "country": "India",
+   "cc": "IN",
+   "page": "https://namak7678.github.io/n3mak-radar/x/www-rishabh-co-in.html"
+  },
+  {
+   "domain": "www.rosewd.com",
+   "group": "qilin",
+   "country": "Unknown",
+   "cc": "",
+   "page": "https://namak7678.github.io/n3mak-radar/x/www-rosewd-com.html"
+  },
+  {
    "domain": "www.sleepboxbymiracle.com",
    "group": "krybit",
    "country": "Russia",
    "cc": "RU",
    "page": "https://namak7678.github.io/n3mak-radar/x/www-sleepboxbymiracle-com.html"
+  },
+  {
+   "domain": "www.volvocarretailsolutions.com",
+   "group": "Wasp",
+   "country": "Sweden",
+   "cc": "SE",
+   "page": "https://namak7678.github.io/n3mak-radar/x/www-volvocarretailsolutions-com.html"
+  },
+  {
+   "domain": "www.yti.com",
+   "group": "Eclipse",
+   "country": "United States",
+   "cc": "US",
+   "page": "https://namak7678.github.io/n3mak-radar/x/www-yti-com.html"
+  },
+  {
+   "domain": "Yingli Green Energy Spain, S.L.U",
+   "group": "osiris",
+   "country": "Spain",
+   "cc": "ES",
+   "page": "https://namak7678.github.io/n3mak-radar/x/yingli-green-energy-spain-s-l-u.html"
   },
   {
    "domain": "Yum! Brands, Inc. / Taco Bell Corporation",
