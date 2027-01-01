@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://namak7678.github.io/n3mak-radar/sitemap.xml
